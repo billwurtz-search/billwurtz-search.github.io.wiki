@@ -2,5 +2,5 @@
 
 ### arguments
 * `before:` and `after:` arguments
-* [`length:` argument](length.md)
+* [`length:` argument](length)
 * `regex:` argument
