@@ -1,6 +1,10 @@
 # *billwurtz-search* documentation
 
-### arguments
+### Filters
+
+### Arguments
 * `before:` and `after:` arguments
 * [`length:` argument](length)
 * `regex:` argument
+
+### Permalinks
