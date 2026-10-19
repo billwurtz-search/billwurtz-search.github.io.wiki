@@ -24,6 +24,6 @@ $$[\enspace \text{length:} \enspace , \enspace \text{'<' OR '>'} \enspace , \ens
 
 ### Examples:
 
-* *`hello length:>500`* searches any 
+* *[`hello length:>500`](https://billwurtz-search.github.io/?q=hello+length:%3E500)* searches<sup>[\[?\]](https://en.wiktionary.org/wiki/search#Noun)</sup> any QnA including the word *"hello"* that has [a field](#relationship-with-filters) that is longer than 500 characters.
 
 ---
