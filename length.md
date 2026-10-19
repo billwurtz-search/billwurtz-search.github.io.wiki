@@ -24,6 +24,9 @@ $$[\enspace \text{length:} \enspace , \enspace \text{'<' OR '>'} \enspace , \ens
 
 ### Examples:
 
-* *[`hello length:>500`](https://billwurtz-search.github.io/?q=hello+length:%3E500)* searches<sup>[\[?\]](https://en.wiktionary.org/wiki/search#Noun)</sup> any QnA including the word *"hello"* that has [a field](#relationship-with-filters) that is longer than 500 characters.
+* *[`hello length:>500`](https://billwurtz-search.github.io/?q=hello+length:%3E500)* searches<sup>[\[?\]](https://en.wiktionary.org/wiki/search#Noun)</sup> any QnA including the word *"hello"* that has [a field](#relationship-with-filters) which is longer than 500 characters in length.
+* *[`length:<10`](https://billwurtz-search.github.io/?q=length:%3C10)* searches any QnA that has a field which is less than 10 characters in length.
+* *[`hello length:>300 length:<500`](https://billwurtz-search.github.io/?q=hello+length:%3E300+length:%3C500)* searches any QnA including the word *"hello"* that has a field which is between 301 and 499 characters in length.
+
 
 ---
