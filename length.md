@@ -1,6 +1,6 @@
 ## `length:`
 
-The `length:` argument allows you to filter questions or answers by their length. This can be combined with a search queries like [other arguments](Home.md#arguments).
+The `length:` argument allows you to filter questions or answers by their length. This can be combined with a search queries like [other arguments](Home#arguments).
 
 ---
 
