@@ -6,7 +6,7 @@ The `length:` argument allows you to filter questions or answers by their length
 
 ### Syntax:
 
-$$[\enspace \text{length:} \enspace , \enspace \text{'<' OR '>'} \enspace , \enspace \langle \text{number} \rangle \enspace , \enspace [\enspace \text{'q' OR 'a'} \enspace] \enspace ]$$
+$$\text{length:} \enspace , \enspace \text{\`<' OR \`>'} \enspace , \enspace \langle \text{number} \rangle \enspace , \enspace [\enspace \text{\`q' OR \`a'} \enspace]$$
 
 ---
 
